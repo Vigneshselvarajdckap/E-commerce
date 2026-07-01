@@ -26,7 +26,7 @@ const Navbar = () => {
     const { cart } = useCart();
     const { wishlist } = useWishlist();
     const { searchTerm, setSearchTerm } = useSearch();
-    // const { theme, toggleTheme } = useTheme();
+    const { theme, toggleTheme } = useTheme();
     const { notifications } = useNotification();
     const { user, logout, role } = useAuth();
 
@@ -83,12 +83,14 @@ const Navbar = () => {
                         </div>
 
                         <div className="flex items-center gap-4">
-                            {/* <button
-                                onClick={toggleTheme}
-                                className="hidden sm:flex bg-[#171717] p-3 rounded-full border border-gray-700 hover:border-white transition"
-                            >
-                                {theme === "dark" ? <FiSun /> : <FiMoon />}
-                            </button> */}
+                            <div className="hidden">
+                                <button
+                                    onClick={toggleTheme}
+                                    className="hidden sm:flex bg-[#171717] p-3 rounded-full border  border-gray-700 hover:border-white transition"
+                                >
+                                    {theme === "dark" ? <FiSun /> : <FiMoon />}
+                                </button>
+                            </div>
 
                             <div className="relative cursor-pointer">
                                 <FiHeart
@@ -224,14 +226,14 @@ const Navbar = () => {
                             Admin
                         </Link>
                     )}
-
-                    {/* <button
-                        onClick={toggleTheme}
-                        className="w-full flex items-center gap-3 bg-black border border-gray-800 p-4 rounded-2xl"
-                    >
-                        {theme === "dark" ? <FiSun /> : <FiMoon />}
-                        Change Theme
-                    </button> */}
+                    <div className="hidden">
+                        <button
+                            onClick={toggleTheme}
+                            className="hidden sm:flex bg-[#171717] p-3 rounded-full border  border-gray-700 hover:border-white transition"
+                        >
+                            {theme === "dark" ? <FiSun /> : <FiMoon />}
+                        </button>
+                    </div>
 
                     <button
                         onClick={() => {
