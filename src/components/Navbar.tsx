@@ -26,7 +26,7 @@ const Navbar = () => {
     const { cart } = useCart();
     const { wishlist } = useWishlist();
     const { searchTerm, setSearchTerm } = useSearch();
-    const { theme, toggleTheme } = useTheme();
+    // const { theme, toggleTheme } = useTheme();
     const { notifications } = useNotification();
     const { user, logout, role } = useAuth();
 
