@@ -1,6 +1,6 @@
 const products = [
   {
-    id: 1,
+    id: "1",
     name: "Luxury Watch",
     price: 7999,
     category: "Accessories",
@@ -14,7 +14,7 @@ const products = [
   },
 
   {
-    id: 2,
+    id: "2",
     name: "Wireless Headphones",
     price: 4999,
     category: "Electronics",
@@ -28,7 +28,7 @@ const products = [
   },
 
   {
-    id: 3,
+    id: "3",
     name: "Sneakers",
     price: 3999,
     category: "Fashion",
@@ -42,7 +42,7 @@ const products = [
   },
 
   {
-    id: 4,
+    id: "4",
     name: "Backpack",
     price: 1999,
     category: "Accessories",
@@ -56,7 +56,7 @@ const products = [
   },
 
   {
-    id: 5,
+    id: "5",
     name: "Gaming Mouse",
     price: 2499,
     category: "Electronics",
@@ -70,7 +70,7 @@ const products = [
   },
 
   {
-    id: 6,
+    id: "6",
     name: "Mechanical Keyboard",
     price: 5499,
     category: "Electronics",
@@ -84,7 +84,7 @@ const products = [
   },
 
   {
-    id: 7,
+    id: "7",
     name: "Sunglasses",
     price: 1499,
     category: "Fashion",
@@ -98,7 +98,7 @@ const products = [
   },
 
   {
-    id: 8,
+    id: "8",
     name: "Leather Wallet",
     price: 1299,
     category: "Accessories",
@@ -112,7 +112,7 @@ const products = [
   },
 
   {
-    id: 9,
+    id: "9",
     name: "Smartphone",
     price: 35999,
     category: "Electronics",
@@ -126,7 +126,7 @@ const products = [
   },
 
   {
-    id: 10,
+    id: "10",
     name: "Denim Jacket",
     price: 2999,
     category: "Fashion",
@@ -140,7 +140,7 @@ const products = [
   },
 
   {
-    id: 11,
+    id: "11",
     name: "Running Shoes",
     price: 4499,
     category: "Fashion",
@@ -154,7 +154,7 @@ const products = [
   },
 
   {
-    id: 12,
+    id: "12",
     name: "Laptop Bag",
     price: 2199,
     category: "Accessories",

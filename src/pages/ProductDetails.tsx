@@ -12,7 +12,9 @@ const ProductDetails = () => {
   const { id } = useParams();
   const { addToCart } = useCart();
 
-  const product = products.find((item) => item.id === Number(id));
+const product = products
+  .map((item) => ({ ...item, id: String(item.id) }))
+  .find((item) => item.id === id);
   
 
   if (!product) {
@@ -27,13 +29,14 @@ const ProductDetails = () => {
     product.images?.[0] || product.image
   );
 
-  const relatedProducts = products
-    .filter(
-      (item) =>
-        item.category === product.category &&
-        item.id !== product.id
-    )
-    .slice(0, 4);
+const relatedProducts = products
+  .map((item) => ({ ...item, id: String(item.id) }))
+  .filter(
+    (item) =>
+      item.category === product?.category &&
+      item.id !== product?.id
+  )
+  .slice(0, 4);
 
   const handleAddToCart = () => {
     addToCart(product);
