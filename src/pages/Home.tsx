@@ -111,18 +111,43 @@ const Home = () => {
               Discover curated premium products designed for modern lifestyle.
             </p>
 
-            <button className="mt-8 bg-white text-black px-8 py-4 rounded-xl font-semibold hover:scale-105 transition">
+            <button
+              onClick={() =>
+                document.getElementById("products")?.scrollIntoView({
+                  behavior: "smooth",
+                })
+              }
+              className="mt-8 bg-white text-black px-8 py-4 rounded-xl font-semibold hover:scale-105 transition"
+            >
               Shop Collection
             </button>
           </div>
 
-          <div className="bg-[#171717] h-[450px] rounded-3xl border border-gray-800 flex items-center justify-center">
-            <h2 className="text-2xl text-gray-500">Premium Product Banner</h2>
+          <div className="relative bg-[#171717] h-[450px] rounded-3xl border border-gray-800 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1200&auto=format&fit=crop"
+              alt="Premium Collection"
+              className="w-full h-full object-cover opacity-80 hover:scale-105 transition duration-700"
+            />
+
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+
+            <div className="absolute bottom-8 left-8">
+              <p className="text-gray-300 uppercase tracking-[4px] text-sm">
+                New Arrival
+              </p>
+              <h2 className="text-4xl font-bold mt-2">
+                Luxury Essentials
+              </h2>
+              <p className="text-gray-400 mt-2">
+                Premium picks for modern lifestyle
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-6 py-16">
+      <section id="products" className="max-w-7xl mx-auto px-6 py-16">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-10">
           <h2 className="text-4xl font-bold">Featured Products</h2>
 
@@ -152,11 +177,10 @@ const Home = () => {
             <button
               key={category}
               onClick={() => setSelectedCategory(category)}
-              className={`px-5 py-2 rounded-xl border transition ${
-                selectedCategory === category
-                  ? "bg-white text-black"
-                  : "bg-[#171717] border-gray-700"
-              }`}
+              className={`px-5 py-2 rounded-xl border transition ${selectedCategory === category
+                ? "bg-white text-black"
+                : "bg-[#171717] border-gray-700"
+                }`}
             >
               {category}
             </button>
