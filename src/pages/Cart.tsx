@@ -15,7 +15,7 @@ const Cart = () => {
   );
 
   return (
-    <div className="bg-black min-h-screen text-white px-6 py-12">
+    <div className="bg-blackmin-h-screen text-white px-6 py-12">
       <div className="max-w-6xl mx-auto">
         <h1 className="text-4xl font-bold mb-6">Shopping Cart</h1>
 

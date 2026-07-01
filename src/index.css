@@ -1,1 +1,60 @@
 @import "tailwindcss";
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(60px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-slideUp {
+  animation: slideUpFade 0.35s ease-out;
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    #171717 25%,
+    #2a2a2a 50%,
+    #171717 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite linear;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+
+@import "tailwindcss";
+
+:root {
+  --bg: #000000;
+  --card: #171717;
+  --text: #ffffff;
+  --muted: #9ca3af;
+  --border: #1f2937;
+}
+
+.light {
+  --bg: #f5f5f5;
+  --card: #ffffff;
+  --text: #111111;
+  --muted: #555555;
+  --border: #dddddd;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
